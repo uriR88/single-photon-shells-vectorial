@@ -1,5 +1,8 @@
 # Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25741311.svg)](https://doi.org/10.5281/zenodo.25741311)
+
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25742096.svg)](https://doi.org/10.5281/zenodo.25742096)
+[![Code & Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25741311.svg)](https://doi.org/10.5281/zenodo.25741311)
+
 Code, numerical data, and figure-generation scripts accompanying the preprint:
 
 > **Uriel Rodríguez Serrano**, *"Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling"* (2026).
@@ -18,7 +21,7 @@ Key results:
 
 ```text
 .
-├── manuscript/    # Compiled preprint PDF (and LaTeX source, if included)
+├── manuscript/    # Compiled preprint PDF (main_en.pdf)
 ├── figs_en/       # Publication-ready vector PDF figures (Figs. 1–7)
 ├── data/          # Cached NumPy (.npz) datasets from the main numerical sweeps
 ├── src/           # Validation, simulation, and figure-export Python scripts
@@ -61,19 +64,30 @@ Run commands from the repository root (with `PYTHONPATH=src` if needed):
 
 ## Citation
 
-If you use this code or dataset, please cite:
+If you use this work, please cite the preprint and/or the archived code and dataset:
+
 ```bibtex
-@misc{rodriguez_serrano_2026_shells,
+@misc{rodriguez_serrano_2026_preprint,
   author       = {Rodríguez Serrano, Uriel},
   title        = {Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling},
   year         = {2026},
+  howpublished = {Preprint, Zenodo},
+  doi          = {10.5281/zenodo.25742096},
+  url          = {[https://doi.org/10.5281/zenodo.25742096](https://doi.org/10.5281/zenodo.25742096)}
+}
+
+@misc{rodriguez_serrano_2026_code,
+  author       = {Rodríguez Serrano, Uriel},
+  title        = {Code and data for: Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling},
+  year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25741311}
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25741311},
+  url          = {[https://doi.org/10.5281/zenodo.25741311](https://doi.org/10.5281/zenodo.25741311)}
 }
 ```
-*(Replace `10.5281/zenodo.XXXXXXX` with the minted Zenodo DOI after release.)*
 
 ## License
 
 - Source code (`src/`): **MIT License**.
-- Manuscript and datasets (`manuscript/`, `data/`, `figs_en/`): **CC BY 4.0**.
+- Manuscript, figures, and datasets (`manuscript/`, `figs_en/`, `data/`): **CC BY 4.0**.
