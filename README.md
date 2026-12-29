@@ -1,5 +1,5 @@
 # Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25741311.svg)](https://doi.org/10.5281/zenodo.25741311)
 Code, numerical data, and figure-generation scripts accompanying the preprint:
 
 > **Uriel Rodríguez Serrano**, *"Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling"* (2026).
