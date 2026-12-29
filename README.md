@@ -68,7 +68,7 @@ If you use this code or dataset, please cite:
   title        = {Single-photon superradiance and subradiance in discrete uniform spheres and finite-thickness spherical shells with vectorial dipole coupling},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25741311}
 }
 ```
 *(Replace `10.5281/zenodo.XXXXXXX` with the minted Zenodo DOI after release.)*
